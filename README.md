@@ -64,25 +64,14 @@
 
 ---
 
-### Education & Languages
+### Spoken Languages
 
-<table>
-  <tr>
-    <td width="58%" valign="top">
-      <b>Education &amp; Credentials</b><br/><br/>
-      • <b>International Online School (USA)</b><br/>
-      <sub><i>[Укажите официальное название школы и годы обучения]</i></sub><br/><br/>
-      • <b>Verified Certificate:</b> <a href="LINK_TO_YOUR_REAL_CERTIFICATE">View Official Credential</a><br/>
-      <sub><i>Положите реальный скан/PDF вашего сертификата в папку <code>assets/</code> или укажите ссылку на верификацию.</i></sub>
-    </td>
-    <td width="42%" valign="top">
-      <b>Spoken Languages</b><br/><br/>
-      <img src="https://img.shields.io/badge/Russian-Native-1F6FEB?style=flat-square" alt="Russian"/><br/><br/>
-      <img src="https://img.shields.io/badge/English-Fluent%20%2F%20Professional-238636?style=flat-square" alt="English"/><br/><br/>
-      <sub>Comfortable working in English-speaking international engineering teams, documentation, and technical architecture reviews.</sub>
-    </td>
-  </tr>
-</table>
+<p align="left">
+  <img src="https://img.shields.io/badge/Russian-Native-1F6FEB?style=for-the-badge" alt="Russian"/>
+  <img src="https://img.shields.io/badge/English-Fluent%20%2F%20Professional-238636?style=for-the-badge" alt="English"/>
+</p>
+
+Comfortable working in English-speaking international engineering teams, documentation, and technical architecture reviews.
 
 ---
 
