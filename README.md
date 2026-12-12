@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://t.me/YOUR_TELEGRAM"><img src="https://img.shields.io/badge/Telegram-Contact-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
+  <a href="https://t.me/h3c0l"><img src="https://img.shields.io/badge/Telegram-Contact-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
   <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-Reach%20Out-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <img src="https://komarev.com/ghpvc/?username=fuck777angel&label=PROFILE%20VIEWS&color=1F6FEB&style=for-the-badge" alt="Profile Views" />
@@ -22,7 +22,7 @@
 
 ### About Me
 
-**Danil Dmitriev** (*Данил Дмитриев Дмитриевич*) — **Senior Python Engineer** and multi-language software developer specializing in scalable backend architectures, systems programming, networking, and cross-platform software.
+**Angel777Dev** — **Senior Python Engineer** and multi-language software developer specializing in scalable backend architectures, systems programming, networking, and cross-platform software.
 
 - **Core Expertise:** High-load asynchronous backends, distributed workers, network engineering, performance-critical native modules, and enterprise tooling.
 - **Engineering Principles:** Clean architecture, strict static typing, automated test coverage, security-by-design, and production observability.
@@ -98,12 +98,12 @@ available_for:
 ### GitHub Analytics
 
 <div align="center">
-  <img height="168" src="https://github-readme-stats.vercel.app/api?username=fuck777angel&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" alt="GitHub Stats" />
-  <img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fuck777angel&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Top Languages" />
+  <img height="168" src="https://github-readme-stats.vercel.app/api?username=angel777dev&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" alt="GitHub Stats" />
+  <img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=angel777dev&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Top Languages" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=fuck777angel&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=angel777dev&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" alt="GitHub Streak" />
 </div>
 
 <div align="center">
